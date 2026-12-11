@@ -1,5 +1,5 @@
 <div align="center">
-*nah, i'm just a coder.*
+nah, i'm just a coder.
 
 former designer & 3D artist
 
